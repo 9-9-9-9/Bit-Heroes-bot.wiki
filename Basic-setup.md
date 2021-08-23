@@ -6,7 +6,7 @@
 4. Play game on web version at https://www.kongregate.com/games/Juppiomenz/bit-heroes using Google Chrome
 5. Make a screenshot and paste/open it using Paint (on Windows) or something like that on other OSes
 6. Point to the top left corner of the in-game screen to find out it's coordinate
-![get x,y](https://drive.google.com/uc?export=view&id=1ltG2LLRb8-kvllUcenpwo1OfrXhgIDWU)
+![get x,y](https://drive.google.com/uc?export=view&id=1pzNrnLDnoDU7K55M5BbWXCDL1EQIDetz)
 7. Open `user-config.properties` file
 8. Update value of `offset.screen.x` and `offset.screen.y`. For example, based on the above picture, we have:
 - `offset.screen.x=206`
