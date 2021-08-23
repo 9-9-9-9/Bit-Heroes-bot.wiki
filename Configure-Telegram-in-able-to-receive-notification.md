@@ -3,3 +3,7 @@ This bot supports pushing notification via Telegram, this is how to do it
 2. Talk to [Bot Father](https://t.me/botfather) as [described here](https://core.telegram.org/bots#6-botfather) and follow a few simple steps. Once you've created a bot and received your authorization token (for example `9999999999:XXXXXXXXXXX-XXXXXXXXXXXXXXXXXXXXXXX`), fill it into the `telegram.token` key on user-config.properties file. For example: `telegram.token=9999999999:XXXXXXXXXXX-XXXXXXXXXXXXXXXXXXXXXXX`
 3. Create a private Telegram channel, find the channel id. [Here is a stackoverflow topic about it](https://stackoverflow.com/questions/33858927/how-to-obtain-the-chat-id-of-a-private-telegram-channel). One found it, fill it into `telegram.channel-id` key on user-config.properties.
 4. Save change
+
+Later on, if you want to disable Telegram, you can choose one of the following ways:
+1. Remove either value of the telegram keys on user-config.properties
+2. Provide `--mute` flag when running program. For example: `./rerun.sh 3 --mute`
