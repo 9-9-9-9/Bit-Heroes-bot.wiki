@@ -1,3 +1,10 @@
+Officially supported environments:
+- Windows 10
+- Ubuntu 18.04
+
+MacOS isn't officially supported, [read me](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Notes-for-MacOS-users)
+
+
 | OS | ReRun/Fishing | Mini-client |
 | --- | --- | --- |
 | Ubuntu 18.04 (development environment) | Work perfectly | Work perfectly |
