@@ -1,5 +1,3 @@
-# Tested environments
-
 | OS | ReRun/Fishing | Mini-client |
 | --- | --- | --- |
 | Ubuntu 18.04 (development environment) | Work perfectly | Work perfectly |
