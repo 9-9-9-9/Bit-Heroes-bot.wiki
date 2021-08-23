@@ -3,14 +3,15 @@
 - JDK 8 for developers
 2. (Developers only) [Install Maven](https://maven.apache.org/install.html)
 3. [Install Google Chrome](https://www.google.com/chrome)
-4. Make a screenshot and paste/open it using Paint (on Windows) or something like that on other OSes
-5. Point to the top left corner of the in-game screen to find out it's coordinate
+4. Play game on web version at https://www.kongregate.com/games/Juppiomenz/bit-heroes using Google Chrome
+5. Make a screenshot and paste/open it using Paint (on Windows) or something like that on other OSes
+6. Point to the top left corner of the in-game screen to find out it's coordinate
 ![get x,y](https://drive.google.com/uc?export=view&id=1ltG2LLRb8-kvllUcenpwo1OfrXhgIDWU)
-6. Open `user-config.properties` file
-7. Update value of `offset.screen.x` and `offset.screen.y`. For example, based on the above picture, we have:
+7. Open `user-config.properties` file
+8. Update value of `offset.screen.x` and `offset.screen.y`. For example, based on the above picture, we have:
 - `offset.screen.x=206`
 - `offset.screen.y=284`
-8. Save file after modified
+9. Save file after modified
 
 - On Ubuntu 18.04, usually `x=0` and `y=57` when using mini client of Google Chrome
 - On Windows 10, usually `x=8` and `y=31` when using mini client of Google Chrome
