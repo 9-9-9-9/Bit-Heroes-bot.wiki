@@ -1,0 +1,15 @@
+1. [Install Java 8](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)
+- JRE 8 for users
+- JDK 8 for developers
+2. (Developers only) [Install Maven](https://maven.apache.org/install.html)
+3. [Install Google Chrome](https://www.google.com/chrome)
+4. Make a screenshot and paste/open it using Paint (on Windows) or something like that on other OSes
+5. Point to the top left corner of the in-game screen to find out it's coordinate
+![get x,y](https://drive.google.com/uc?export=view&id=1ltG2LLRb8-kvllUcenpwo1OfrXhgIDWU)
+6. Open `user-config.properties` file
+7. Update value of `offset.screen.x` and `offset.screen.y`. For example, based on the above picture, we have:
+- `offset.screen.x=206`
+- `offset.screen.y=284`
+8. Save file after modified
+
+Why have to do that? To optimize performance of this bot, I use some hard-coded relative coordinate and only scan specific screen rectangle.
