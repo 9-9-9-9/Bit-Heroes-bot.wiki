@@ -12,4 +12,8 @@
 - `offset.screen.y=284`
 8. Save file after modified
 
+- On Ubuntu 18.04, usually `x=0` and `y=57` when using mini client of Google Chrome
+- On Windows 10, usually `x=8` and `y=31` when using mini client of Google Chrome
+- On MacOS 10.14, usually `x=0` and `y=45` when using mini client of Google Chrome
+
 Why have to do that? To optimize performance of this bot, I use some hard-coded relative coordinate and only scan specific screen rectangle.
