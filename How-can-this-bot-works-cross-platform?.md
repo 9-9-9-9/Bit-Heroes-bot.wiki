@@ -5,7 +5,7 @@ Original issue:
 - Detect pixel color and image from screen usually won't works because the `Gamma Correction` issue. For example on Linux the green color show as 138,232,67 (RGB) but on Windows it may display as 100,240,50
 ___
 Resolve:
-- Use 3 kinds of image
+- Use images with 3 kinds of custom format
   - Same Pix image which was extracted from 2 images and only keep pixels which exists on both source images
     - Pixels with RGB = 0xFFFFFF (white) are treated as transparent color and any color match this
     - Other pixels with RGB != 0xFFFFFF much be match
@@ -16,7 +16,8 @@ Resolve:
     - Pixels with RGB = 0xFFFFFF (white) are treated as transparent color and any color match this
     - The provided RGB must be match
     - Other pixels with RGB != 0xFFFFFF and provided RGB will match any pixels with RGB different with provided RGB
-- Basically, the images contain only black and similar to black colors which will match cross platforms
+- Basically, the images contain only black and similar to black colors which doesn't faced with the `Gamma Correction` issue and will match cross platforms
+- Use hard-coded coordinate to detect image on a small screen rectangle with good performance and click <= this is why you have to configure `screen.offset.x` and `screen.offset.y` on user-config.properties file [as described where](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Basic-setup)
 
 For example:
 - Same Pix:
