@@ -14,4 +14,4 @@ MacOS isn't officially supported, [read me](https://github.com/9-9-9-9/Bit-Heroe
 Officially supported game resolution:
 - 800x520 (play Bit Heroes on [web](https://www.kongregate.com/games/Juppiomenz/bit-heroes))
 
-Other game resolution aren't supported
+Other game resolution aren't supported. Steam doesn't support 800x520 screen resolution so currently not supported
