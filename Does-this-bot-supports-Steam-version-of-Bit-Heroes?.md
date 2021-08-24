@@ -6,4 +6,4 @@ This bot program use some hard-coded coordinate method and originally developed 
 ___
 Will it support Steam version in the future?
 
-Maybe, I will support screen resolution 800x400 of the Steam one if I have time and effort to make it
+Maybe, I will support screen resolution 800x480 of the Steam one if I have time and effort to make it
