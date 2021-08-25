@@ -12,7 +12,6 @@ MacOS isn't officially supported, [read me](https://github.com/9-9-9-9/Bit-Heroe
 | Windows 7 x64 (on Virtual Box) | Work perfectly | Basically good | Work perfectly |
 | MacOS 10.14 High Sierra | **Not work** | N/A | Work perfectly |
 
-Officially supported game resolution:
-- 800x520 (play Bit Heroes on [web](https://www.kongregate.com/games/Juppiomenz/bit-heroes))
-
-[Steam game resolution 800x480 is partially supported](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Does-this-bot-supports-Steam-version-of-Bit-Heroes%3F)
+Supported game resolution:
+- Officially: 800x520 (play Bit Heroes on [web](https://www.kongregate.com/games/Juppiomenz/bit-heroes))
+- Partially: [Steam 800x480](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Does-this-bot-supports-Steam-version-of-Bit-Heroes%3F)
