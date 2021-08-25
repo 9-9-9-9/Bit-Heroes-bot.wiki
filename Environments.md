@@ -1,6 +1,10 @@
-Officially supported OS platform:
+Officially supported OS platforms:
 - Windows 10
 - Ubuntu 18.04
+
+Additional OS platforms used during development:
+- Windows 7 x64 on VirtualBox
+- MacOS 10.14 High Sierra on Mac Air 2017
 
 MacOS isn't officially supported, [read me](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Notes-for-MacOS-users)
 
