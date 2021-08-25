@@ -8,4 +8,4 @@ For example if you want to use the feature `--exit=X` on the ReRun function, you
 and then save the file
 
 Otherwise you can run app directly from commandline
-> java -jar BitHeroes.jar <function_name> <param1> [<param2> [--flags]]
+> java -jar BitHeroes.jar "function_name" "param1" ["param2"] [--flags]
