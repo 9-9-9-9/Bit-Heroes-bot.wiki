@@ -1,9 +1,7 @@
-The answer is **No**
-___
-Why? 
+The answer is ~No~ **Yes** from release v1.0.4
 
-This bot program use some hard-coded coordinate method and originally developed for [web version of Bit Heroes](https://www.kongregate.com/games/Juppiomenz/bit-heroes) which have screen resolution is 800x520 and the Steam version does not support this resolution.
-___
-Will it support Steam version in the future?
+and *No* for previous releases
 
-Maybe, I will support screen resolution 800x480 of the Steam one if I have time and effort to make it
+But you have to set the game resolution to 800x480
+
+and manually move your game window to top left corner of your screen
