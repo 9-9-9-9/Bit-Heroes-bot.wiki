@@ -5,14 +5,14 @@ Officially supported OS platform:
 MacOS isn't officially supported, [read me](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Notes-for-MacOS-users)
 
 
-| OS | ReRun/Fishing | Mini-client |
+| OS | ReRun/Fishing on Mini-client | ReRun/Fishing on Steam 800x480 | Mini-client |
 | --- | --- | --- |
-| Ubuntu 18.04 (development environment) | Work perfectly | Work perfectly |
-| Windows 10 x64 | Work perfectly | Work perfectly |
-| Windows 7 x64 (on Virtual Box) | Work perfectly | Work perfectly |
-| MacOS 10.14 High Sierra | **Not work** | Work perfectly |
+| Ubuntu 18.04 (development environment) | Work perfectly | N/A | Work perfectly |
+| Windows 10 x64 | Work perfectly | Not tested | Work perfectly |
+| Windows 7 x64 (on Virtual Box) | Work perfectly | Basically good | Work perfectly |
+| MacOS 10.14 High Sierra | **Not work** | N/A | Work perfectly |
 
 Officially supported game resolution:
 - 800x520 (play Bit Heroes on [web](https://www.kongregate.com/games/Juppiomenz/bit-heroes))
 
-Other game resolution aren't supported. Steam doesn't support 800x520 screen resolution so currently not supported
+[Steam game resolution 800x480 is partially supported](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Does-this-bot-supports-Steam-version-of-Bit-Heroes%3F)
