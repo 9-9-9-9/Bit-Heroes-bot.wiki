@@ -6,7 +6,7 @@ MacOS isn't officially supported, [read me](https://github.com/9-9-9-9/Bit-Heroe
 
 
 | OS | ReRun/Fishing on Mini-client | ReRun/Fishing on Steam 800x480 | Mini-client |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | Ubuntu 18.04 (development environment) | Work perfectly | N/A | Work perfectly |
 | Windows 10 x64 | Work perfectly | Not tested | Work perfectly |
 | Windows 7 x64 (on Virtual Box) | Work perfectly | Basically good | Work perfectly |
