@@ -24,4 +24,6 @@ For example:
   - Note: the red color pixels are generated automatically as border of the black area
 
 Sample command:
-> ./matrix.sh 0xFFFFFF 60 /path/to/button/start_fishing.bmp
+> ./matrix.sh FFFFFF 60 /path/to/button/start_fishing.bmp
+
+**Important: always use BMP images**
