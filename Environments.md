@@ -9,6 +9,7 @@ MacOS isn't officially supported, [read me](https://github.com/9-9-9-9/Bit-Heroe
 | --- | --- | --- |
 | Ubuntu 18.04 (development environment) | Work perfectly | Work perfectly |
 | Windows 10 x64 | Work perfectly | Work perfectly |
+| Windows 7 x64 (on Virtual Box) | Work perfectly | Work perfectly |
 | MacOS 10.14 High Sierra | **Not work** | Work perfectly |
 
 Officially supported game resolution:
