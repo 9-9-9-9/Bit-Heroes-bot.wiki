@@ -2,6 +2,10 @@ Welcome to the Bit-Heroes-bot wiki!
 
 Sub-links:
 - [Basic setup](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Basic-setup)
+- [Function `rerun`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22rerun%22)
+- [Function `fishing`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22fishing%22)
+- [Function `world-boss`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22world-boss%22)
+- [Function `client` (mini-client) on Chrome](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22client%22-(mini-client-on-Chrome))
 - [Environments](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Environments)
 - [Does this bot supports Steam version of Bit Heroes?](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Does-this-bot-supports-Steam-version-of-Bit-Heroes%3F)
 - [Application flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
