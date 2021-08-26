@@ -5,7 +5,7 @@
   - Linux/Mac: run `./invasion.sh` from terminal
   
 Arguments:
-> accept first argument as `loop count` is how many times to do PVP before exit
+> accept first argument as `loop count` is how many times to do Invasion before exit
 
 Supported flags:
 - `--exit=X` means will exit after X secs if not completed, no matter how many loop remaining. Usage: `./invasion.sh 10 --exit=1200` means will stop doing Invasion after farmed 10 times or after 1200 seconds (20m), depends which condition completed first
