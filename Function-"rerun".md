@@ -18,7 +18,7 @@ Notes:
 - Push notification to Telegram when detect Reconnect button (critical), not see ReRun within 15m (critical), exit (normal). But only works if you correctly configured Telegram
 
 Test result
-| OS | ReRun on Mini-client | ReRun on Steam 800x480 |
+| OS | ReRun on Mini-client 800x520 | ReRun on Steam 800x480 |
 | --- | --- | --- |
 | Ubuntu 18.04 (development environment) | Work perfectly | N/A |
 | Windows 10 x64 | Work perfectly | Basically good |
