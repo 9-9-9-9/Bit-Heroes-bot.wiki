@@ -10,8 +10,22 @@ Steps:
 - Linux/Mac: run file `./client.sh` from terminal
 
 Enjoy it
-- Windows: click and run file `mini-game-on-chrome.bat`
-- Linux/Mac: run file `./mini` or `./mini-game-on-chrome.sh` from terminal
+- Windows: click and run file `mini-game-on-chrome*.bat`
+- Linux/Mac: run file `./mini` or `./mini-game-on-chrome*.sh` from terminal
+
+Notes: it's able to generate more than one client, just by modify the '1.' prefix of the keys, support up to maximum 10 accounts. For example:
+  - Batch 1 uses the following keys:
+    - `1.game.kong.user.id`
+    - `1.game.kong.user.name`
+    - `1.game.auth.token`
+  - Batch 2 uses the following keys:
+    - `2.game.kong.user.id`
+    - `2.game.kong.user.name`
+    - `2.game.auth.token`
+  - Batch 10 uses the following keys:
+    - `10.game.kong.user.id`
+    - `10.game.kong.user.name`
+    - `10.game.auth.token`
 
 Test result
 | OS | Mini-client 800x520 |
