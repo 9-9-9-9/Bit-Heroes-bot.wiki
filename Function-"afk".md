@@ -9,7 +9,9 @@
   - Linux/Mac: 
     - run `./afk.sh` from terminal
     - or command `java -jar BitHeroes.jar afk`
-- Not support Steam
+- Steam (from 1.3.2):
+  - Click and run: `steam.afk.bat`
+  - Run from commandline: `java -jar BitHeroes.jar afk --steam`
 
 Supported flags:
 - `--pvp` do PVP
@@ -21,6 +23,7 @@ Supported flags:
 - `--raid` do Raid, but [must select raid level & mode](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Select-Raid-World-Boss-level,-mode,..-using-%60setting%60-function)
 - `--all` do everything above
 - `--exit=X` means will exit after X secs if not completed, no matter how many loop remaining. Usage: `./afk.sh --exit=1800` means will stop after 1800 seconds (30m)
+- `--profile=X` specific configuration profile (contains which Raid/World Boss to farm, which Raid mode Normal/Hard/Heroic to select)
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
 
 Notes:
