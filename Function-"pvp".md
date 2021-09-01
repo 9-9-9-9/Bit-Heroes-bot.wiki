@@ -3,6 +3,9 @@
 - Mini-client or Web:
   - Windows: click and run `pvp.bat`
   - Linux/Mac: run `./pvp.sh` from terminal
+- Steam:
+  - Click and run: `steam.pvp.bat`
+  - Run from commandline: `java -jar BitHeroes.jar pvp <loop_count> --steam`
   
 Arguments:
 > accept first argument as `loop count` is how many times to do PVP before exit
