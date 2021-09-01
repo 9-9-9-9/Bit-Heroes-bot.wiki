@@ -18,6 +18,7 @@ Supported flags:
 - `--invasion` do Invasion
 - `--trials` do Trials
 - `--gauntlet` do Gauntlet
+- `--raid` do Raid
 - `--all` do everything above
 - `--exit=X` means will exit after X secs if not completed, no matter how many loop remaining. Usage: `./afk.sh --exit=1800` means will stop after 1800 seconds (30m)
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
