@@ -3,7 +3,7 @@
 - Mini-client or Web:
   - Windows: click and run `world-boss.bat`
   - Linux/Mac: run `./world-boss.sh` from terminal
-- Steam:
+- Steam (from release 1.3.1):
   - Click and run: `steam.world-boss.bat`
   - Run from commandline: `java -jar BitHeroes.jar world-boss <loop_count> --steam`
   
