@@ -15,7 +15,7 @@
 
 - On Ubuntu 18.04, usually `x=0` and `y=57` when using mini client of Google Chrome
 - On Windows 10, usually `x=8` and `y=31` when using mini client of Google Chrome
-- On Windows 7, usually `x=4` and `y=24` when using mini client of Google Chrome
+- On Windows 7, usually `x=4` and `y=24` when using mini client of Google Chrome or `x=7` and `y=30` when using Steam client
 - On MacOS 10.14, usually `x=0` and `y=45` when using mini client of Google Chrome
 
 Why have to do that? To optimize performance of this bot, I use some hard-coded relative coordinate and only scan specific screen rectangle.
