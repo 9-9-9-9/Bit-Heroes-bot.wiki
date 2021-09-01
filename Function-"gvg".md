@@ -3,6 +3,9 @@
 - Mini-client or Web:
   - Windows: click and run `gvg.bat`
   - Linux/Mac: run `./gvg.sh` from terminal
+- Steam (from 1.3.2):
+  - Click and run: `steam.gvg.bat`
+  - Run from commandline: `java -jar BitHeroes.jar gvg --steam`
   
 Arguments:
 > accept first argument as `loop count` is how many times to do GVG before exit
