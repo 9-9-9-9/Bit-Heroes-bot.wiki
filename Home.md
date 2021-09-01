@@ -10,6 +10,7 @@ Sub-links:
 - [Function `pvp`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22pvp%22)
 - Function [`invasion`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22invasion%22) / [`gvg`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22gvg%22)
 - Function [`trials`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22trials%22) / [`gauntlet`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22gauntlet%22)
+- [Select Raid World Boss level, mode,.. using `setting` function](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Select-Raid-World-Boss-level,-mode,..-using-%60setting%60-function)
 - [Environments](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Environments)
 - [Does this bot supports Steam version of Bit Heroes?](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Does-this-bot-supports-Steam-version-of-Bit-Heroes%3F)
 - [Application flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
