@@ -3,6 +3,9 @@
 - Mini-client or Web:
   - Windows: click and run `gauntlet.bat`
   - Linux/Mac: run `./gauntlet.sh` from terminal
+- Steam (from 1.3.2):
+  - Click and run: `steam.gauntlet.bat`
+  - Run from commandline: `java -jar BitHeroes.jar gauntlet --steam`
   
 Arguments:
 > accept first argument as `loop count` is how many times to do Gauntlet before exit
