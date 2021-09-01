@@ -19,5 +19,5 @@ Test result
 | --- | --- | --- |
 | Ubuntu 18.04 (development environment) | Work perfectly | N/A |
 | Windows 10 x64 | Not tested | Not yet supported |
-| Windows 7 x64 (on Virtual Box) | Not tested | Not yet supported |
+| Windows 7 x64 (on Virtual Box) | Not tested | Work perfectly |
 | ~MacOS 10.14 High Sierra~ | Not work | Not work |
