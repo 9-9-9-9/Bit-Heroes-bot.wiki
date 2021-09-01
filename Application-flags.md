@@ -2,8 +2,9 @@
 | --- | --- | --- | --- |
 | `--help` | Print help message | No | All |
 | `--exit=X` | Exit after X seconds, no matter how many turns remaining | No exit | ReRun + Fishing + WorldBoss |
-| `--steam` | (Windows only) if you want to control Bit Heroes on Steam, with game resolution 800x480 | No (800x520) | ReRun + Fishing |
-| `--web` | If you want to control Bit Heroes on Web/Mini-client, with game resolution 800x520 | Yes (800x520) | ReRun + Fishing + WorldBoss |
+| `--steam` | (Windows only) if you want to control Bit Heroes on Steam, with game resolution 800x480 | No (800x520) | ReRun + Fishing + AFK + PVP + World Boss + GVG + Gauntlet |
+| `--web` | If you want to control Bit Heroes on Web/Mini-client, with game resolution 800x520 | Yes (800x520) | ReRun + Fishing + AFK + PVP + World Boss + GVG + Gauntlet + Invasion + Trials |
+| `--profile=X` | Specific configuration profile (contains which Raid/World Boss to farm, which Raid mode Normal/Hard/Heroic to select). Configure it by using [function `setting`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Select-Raid-World-Boss-level,-mode,..-using-%60setting%60-function) | None | AFK + World Boss |
 | `--debug` | Print debug messages | No print | All |
 | `--mute` | Do not push notification to Telegram channel | Muted | All |
 | `--img` | (for debugging purpose) Save images to `./out/<app_name>` directory | Not save | All |
