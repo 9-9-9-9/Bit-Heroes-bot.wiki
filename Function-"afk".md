@@ -9,7 +9,7 @@
   - Linux/Mac: 
     - run `./afk.sh` from terminal
     - or command `java -jar BitHeroes.jar afk`
-- Steam (from 1.3.2):
+- Steam **(from 1.3.2, currently not yet supported Invasion & Trials):**
   - Click and run: `steam.afk.bat`
   - Run from commandline: `java -jar BitHeroes.jar afk --steam`
 
@@ -38,5 +38,5 @@ Test result
 | --- | --- | --- |
 | Ubuntu 18.04 (development environment) | Work perfectly | N/A |
 | Windows 10 x64 | Not tested | Not supported |
-| Windows 7 x64 (on Virtual Box) | Not work | Not supported |
+| Windows 7 x64 (on Virtual Box) | Not work | Work perfectly |
 | ~MacOS 10.14 High Sierra~ | Not work | N/A |
