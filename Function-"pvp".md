@@ -3,7 +3,7 @@
 - Mini-client or Web:
   - Windows: click and run `pvp.bat`
   - Linux/Mac: run `./pvp.sh` from terminal
-- Steam:
+- Steam (from release 1.3.1):
   - Click and run: `steam.pvp.bat`
   - Run from commandline: `java -jar BitHeroes.jar pvp <loop_count> --steam`
   
