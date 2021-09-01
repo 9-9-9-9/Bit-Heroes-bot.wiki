@@ -18,6 +18,6 @@ Test result
 | OS | PVP on Mini-client 800x520 | PVP on Steam 800x480 |
 | --- | --- | --- |
 | Ubuntu 18.04 (development environment) | Work perfectly | N/A |
-| Windows 10 x64 | Not tested | Not yet supported |
-| Windows 7 x64 (on Virtual Box) | Not tested | Not yet supported |
-| ~MacOS 10.14 High Sierra~ | Not work | Not work |
+| Windows 10 x64 | Not tested | Not tested |
+| Windows 7 x64 (on Virtual Box) | Not tested | Work perfectly |
+| ~MacOS 10.14 High Sierra~ | Not work | N/A |
