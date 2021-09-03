@@ -9,7 +9,7 @@
   - Linux/Mac: 
     - run `./afk.sh` from terminal
     - or command `java -jar BitHeroes.jar afk`
-- Steam **(from 1.3.2, currently not yet supported Invasion & Trials):**
+- Steam **(from 1.4.0, currently not yet supported Invasion):**
   - Click and run: `steam.afk.bat`
   - Run from commandline: `java -jar BitHeroes.jar afk --steam`
 
@@ -18,6 +18,7 @@ Supported flags:
 - `--boss` do world boss, but [must select world boss level](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Select-Raid-World-Boss-level,-mode,..-using-%60setting%60-function)
 - `--gvg` do GVG
 - `--invasion` do Invasion
+- `--expedition` do Expedition
 - `--trials` do Trials
 - `--gauntlet` do Gauntlet
 - `--raid` do Raid, but [must select raid level & mode](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Select-Raid-World-Boss-level,-mode,..-using-%60setting%60-function)
