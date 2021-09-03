@@ -12,7 +12,6 @@ Arguments:
 
 Supported flags:
 - `--exit=X` means will exit after X secs if not completed, no matter how many loop remaining. Usage: `./trials.sh 10 --exit=1200` means will stop doing Trials after farmed 10 times or after 1200 seconds (20m), depends which condition completed first
-- `--steam` for Steam client
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
 
 Test result
