@@ -3,12 +3,16 @@
 - Mini-client or Web:
   - Windows: click and run `trials.bat`
   - Linux/Mac: run `./trials.sh` from terminal
+- Steam (from 1.4.0):
+  - Click and run: `steam.trials.bat`
+  - Run from commandline: `java -jar BitHeroes.jar trials <loop_count> --steam`
   
 Arguments:
 > accept first argument as `loop count` is how many times to do Trials before exit
 
 Supported flags:
 - `--exit=X` means will exit after X secs if not completed, no matter how many loop remaining. Usage: `./trials.sh 10 --exit=1200` means will stop doing Trials after farmed 10 times or after 1200 seconds (20m), depends which condition completed first
+- `--steam` for Steam client
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
 
 Test result
