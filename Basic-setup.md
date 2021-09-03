@@ -19,3 +19,5 @@
 - On MacOS 10.14, usually `x=0` and `y=45` when using mini client of Google Chrome
 
 Why have to do that? To optimize performance of this bot, I use some hard-coded relative coordinate and only scan specific screen rectangle.
+
+#### From version [1.4.0](https://github.com/9-9-9-9/Bit-Heroes-bot/releases/tag/release-1.4.0), JNA was added and it helps detect game screen offset automatically so you may not need to update those values
