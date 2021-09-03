@@ -6,6 +6,7 @@
   
 Arguments:
 > accept first argument as `loop count` is how many times to do Invasion before exit
+>
 > accept second argrument as dimension to enter. Accepted values are 1,2,3,4 stands for BlubLix, Mowhi, WizBot, Astamus
 
 Supported flags:
