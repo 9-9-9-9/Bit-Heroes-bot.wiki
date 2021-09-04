@@ -1,13 +1,6 @@
 *This function only hit first opponent and does not support select PVP ticket cost, so choose it before turn this on*
 
-- Mini-client or Web:
-  - Windows: click and run `pvp.bat`
-  - Linux/Mac: run `./pvp.sh` from terminal
-- Steam (from release 1.3.1):
-  - Click and run: `steam.pvp.bat`
-  - Run from commandline: `java -jar BitHeroes.jar pvp <loop_count> --steam`
-  
-Arguments:
+Arguments for scripting mode:
 > accept first argument as `loop count` is how many times to do PVP before exit
 
 Supported flags:
