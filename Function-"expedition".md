@@ -1,13 +1,6 @@
 *This function does not support select badge cost, so choose it before turn this on*
 
-- Mini-client or Web:
-  - Windows: click and run `expedition.bat`
-  - Linux/Mac: run `./expedition.sh` from terminal
-- Steam (from 1.4.0):
-  - Click and run: `steam.expedition.bat`
-  - Run from commandline: `java -jar BitHeroes.jar expedition <loop_count> --steam`
-  
-Arguments:
+Arguments for scripting mode:
 > accept first argument as `loop count` is how many times to do Expedition before exit
 
 Supported flags:
