@@ -1,10 +1,6 @@
 *This function does not support select badge cost, so choose it before turn this on*
 
-- Mini-client or Web:
-  - Windows: click and run `invasion.bat`
-  - Linux/Mac: run `./invasion.sh` from terminal
-  
-Arguments:
+Arguments for scripting mode:
 > accept first argument as `loop count` is how many times to do Invasion before exit
 
 Supported flags:
