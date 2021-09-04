@@ -1,3 +1,5 @@
+For a full list of supported flags for each bot function, please run `help.bat` (Windows) or `help.sh` (Linux/MacOS)
+
 | Name | Desc | Default | Applies to |
 | --- | --- | --- | --- |
 | `--help` | Print help message | No | All |
