@@ -1,13 +1,6 @@
 *This function does not support select difficulty and token cost, so choose it before turn this on*
 
-- Mini-client or Web:
-  - Windows: click and run `trials.bat`
-  - Linux/Mac: run `./trials.sh` from terminal
-- Steam (from 1.4.0):
-  - Click and run: `steam.trials.bat`
-  - Run from commandline: `java -jar BitHeroes.jar trials <loop_count> --steam`
-  
-Arguments:
+Arguments for scripting mode:
 > accept first argument as `loop count` is how many times to do Trials before exit
 
 Supported flags:
