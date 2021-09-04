@@ -1,17 +1,7 @@
 > Since version 1.2.4
+> Since version 1.4.0, supported all for Web and except Invasion for Steam
 
 *This function does not support select level/mode, how many badge/ticket/... to consumes and can only everything by default so please chose everything first manually then use this*
-
-- Mini-client or Web:
-  - Windows:
-    - click and run `afk.bat`
-    - or run from command line: `java -jar BitHeroes.jar afk`
-  - Linux/Mac: 
-    - run `./afk.sh` from terminal
-    - or command `java -jar BitHeroes.jar afk`
-- Steam **(from 1.4.0, currently not yet supported Invasion):**
-  - Click and run: `steam.afk.bat`
-  - Run from commandline: `java -jar BitHeroes.jar afk --steam`
 
 Supported flags:
 - `--pvp` do PVP
