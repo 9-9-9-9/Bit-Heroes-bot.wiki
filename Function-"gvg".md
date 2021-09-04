@@ -1,13 +1,6 @@
 *This function does not support select badge cost, so choose it before turn this on*
 
-- Mini-client or Web:
-  - Windows: click and run `gvg.bat`
-  - Linux/Mac: run `./gvg.sh` from terminal
-- Steam (from 1.3.2):
-  - Click and run: `steam.gvg.bat`
-  - Run from commandline: `java -jar BitHeroes.jar gvg <loop_count> --steam`
-  
-Arguments:
+Arguments for scripting mode:
 > accept first argument as `loop count` is how many times to do GVG before exit
 
 Supported flags:
