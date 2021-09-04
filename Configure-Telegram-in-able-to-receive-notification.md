@@ -8,4 +8,4 @@ This bot supports pushing notification via Telegram, this is how to do it
 
 Later on, if you want to disable Telegram, you can choose one of the following ways:
 1. Remove either value of the telegram keys on user-config.properties
-2. Provide `--mute` flag when running program. For example: `./rerun.sh 3 --mute`
+2. Provide `--mute` flag when running program
