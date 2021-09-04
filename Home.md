@@ -12,7 +12,7 @@ Sub-links:
 - Function [`trials`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22trials%22) / [`gauntlet`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22gauntlet%22)
 - [Select Raid World Boss level, mode,.. using `setting` function](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Select-Raid-World-Boss-level,-mode,..-using-%60setting%60-function)
 - [Environments](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Environments)
-- [Does this bot supports Steam version of Bit Heroes?](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Does-this-bot-supports-Steam-version-of-Bit-Heroes%3F)
+- Does this bot supports [Steam version](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Does-this-bot-supports-Steam-version-of-Bit-Heroes%3F) or [Web version](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Does-this-bot-supports-Web-version-of-Bit-Heroes%3F) of Bit Heroes?
 - [Application flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
 - [Configure pushing notification via Telegram](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Configure-Telegram-in-able-to-receive-notification)
 - [Notes for MacOS users](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Notes-for-MacOS-users)
