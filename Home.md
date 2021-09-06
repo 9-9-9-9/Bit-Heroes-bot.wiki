@@ -1,4 +1,4 @@
-Welcome to the Bit-Heroes-bot wiki!
+Welcome to wiki of the 99bot!
 
 Sub-links:
 - [Basic setup](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Basic-setup)
