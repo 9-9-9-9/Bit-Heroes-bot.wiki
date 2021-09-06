@@ -15,73 +15,143 @@ After completed configuration, settings will be saved into a file named `readonl
 
 #### Sample output of this app
 ** WARNING ** This is an utility for setting purpose only
+>
 > 
+>
 > 
+>
 > ==================================
+>
 > Existing profiles:
+>
 >   1
+>
 >   2
+>
 > 
+>
 > Which profile do you want to edit?
+>
 > (You can select an existing profile to edit or specify a new profile by typing a new name)
+>
 > ** WARNING ** Please complete the above question first, otherwise bot will be hanged here!!!
+>
 > for_t4
+>
 > 
+>
 > 
+>
 > ==================================
+>
 > All Raid levels:
+>
 >    1. R1 (T4)
+>
 >    2. R2 (T5)
+>
 >    3. R3 (T6)
+>
 >    4. R4 (T7)
+>
 >    5. R5 (T8)
+>
 >    6. R6 (T9)
+>
 >    7. R7 (T10)
+>
 >    8. R8 (T11)
+>
 >    9. R9 (T12)
+>
 >   10. R10 (T13)
+>
 >   11. R11 (T14)
+>
 >   12. R12 (T15)
+>
 >   13. R13 (T16)
+>
 > Specific Raid level?
+>
 > (See the list above. To skip and keep the current value, just leave this empty and press Enter)
+>
 > ** WARNING ** Please complete the above question first, otherwise bot will be hanged here!!!
+>
 > 1
+>
 > 
+>
 > 
+>
 > ==================================
+>
 > All Raid's difficulty mode:
+>
 >    1. NORMAL
+>
 >    2. HARD
+>
 >    3. HEROIC
+>
 > Specific Raid mode?
+>
 > (See the list above. To skip and keep the current value, just leave this empty and press Enter)
+>
 > ** WARNING ** Please complete the above question first, otherwise bot will be hanged here!!!
+>
 > 2
+>
 > 
+>
 > 
+>
 > ==================================
+>
 > All World Boss levels:
+>
 >    1. Orlag Clan (T3-T12)
+>
 >    2. Netherworld (T3-T13)
+>
 >    3. Melvin Factory (T10-T11)
+>
 >    4. 3XT3RM1N4T10N (T10-T11)
+>
 >    5. Brimstone Syndicate (T11-T12)
+>
 >    6. Titans Attack! (T11-T16)
+>
 >    7. The Ignited Abyss
+>
 >    8. The Wolf's Deception (T13-T16)
+>
 > Specific World Boss level?
+>
 > (See the list above. To skip and keep the current value, just leave this empty and press Enter)
+>
 > ** WARNING ** Please complete the above question first, otherwise bot will be hanged here!!!
+>
 > 1
+>
 > 
+>
 > 
+>
 > ==================================
+>
 > Your setting:
+>
 >   HARD mode of raid R1 (T4)
+>
 >   world boss Orlag Clan (T3-T12)
+>
 > Do you want to save the above setting into profile name 'for_t4' ?
+>
 > (Press Y/N then enter)
+>
 > ** WARNING ** Please complete the above question first, otherwise bot will be hanged here!!!
+>
 > y
+>
 > Saved successfully
