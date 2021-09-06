@@ -2,7 +2,7 @@ Arguments for scripting mode:
 > accept first argument as `loop count` is how many times to do Raid before exit
 
 Supported flags:
-- `--exit=X` means will exit after X secs if not completed, no matter how many loop remaining
+- `--exit=X` means bot will exit after X secs if not completed, no matter how many loop remaining
 - `--profile=X` specific configuration profile about which Raid to farm
 - `--shutdown` shutdown your computer after bot exit
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
