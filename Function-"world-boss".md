@@ -6,6 +6,7 @@ Arguments for scripting mode:
 Supported flags:
 - `--exit=X` means will exit after X secs if not completed, no matter how many loop remaining. Usage: `./world-boss.sh 10 --exit=1200` means will stop farming boss after farmed 10 times or after 1200 seconds (20m), depends which condition completed first
 - `--profile=X` specific configuration profile about which World Boss to farm
+- `--shutdown` shutdown your computer after bot exit
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
 
 Test result
