@@ -7,6 +7,7 @@ Sub-links:
 - [Function `client` (mini-client) on Chrome](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22client%22-(mini-client-on-Chrome))
 - [Function `afk`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22afk%22)
 - [Function `world-boss`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22world-boss%22)
+- [Function `raid`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22raid%22)
 - [Function `pvp`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22pvp%22)
 - Function [`invasion`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22invasion%22) / [`gvg`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22gvg%22) / [`expedition`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22expedition%22)
 - Function [`trials`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22trials%22) / [`gauntlet`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22gauntlet%22)
