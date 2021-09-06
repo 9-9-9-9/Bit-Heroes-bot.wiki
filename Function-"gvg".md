@@ -4,7 +4,7 @@ Arguments for scripting mode:
 > accept first argument as `loop count` is how many times to do GVG before exit
 
 Supported flags:
-- `--exit=X` means will exit after X secs if not completed, no matter how many loop remaining. Usage: `./gvg.sh 10 --exit=1200` means will stop doing GVG after farmed 10 times or after 1200 seconds (20m), depends which condition completed first
+- `--exit=X` means bot will exit after X secs if not completed, no matter how many loop remaining
 - `--shutdown` shutdown your computer after bot exit
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
 
