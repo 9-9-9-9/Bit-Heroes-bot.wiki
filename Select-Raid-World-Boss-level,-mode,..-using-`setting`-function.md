@@ -12,6 +12,7 @@ After completed configuration, settings will be saved into a file named `readonl
 | Raid level | `ig.user.raid.level` | in range 1-13 | 1 = R1 (T4), 13 = R13 (T16) |
 | Raid mode | `ig.user.raid.mode` | in range 1-3 | 1 = Normal, 2 = Hard, 3 = Heroic |
 | World Boss level | `ig.user.world-boss.level` | in range 1-8 | 1 = Orlag Clan (T3-T12), 3 = Melvin Factory (T10-T11),... |
+| Expedition door to enter | `ig.user.expedition.place` | in range 1-4 | for example in Idol Dimension, 1 = Blublix (first door) and 4 = Astamus (final door) |
 
 #### Sample output of this app
 ** WARNING ** This is an utility for setting purpose only
