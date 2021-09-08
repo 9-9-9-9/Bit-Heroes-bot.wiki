@@ -7,12 +7,12 @@ you will go through an instruction to select which boss to fight on World Boss, 
 
 After completed configuration, settings will be saved into a file named `readonly.<profile_name>.user-config.properties`. That file will be managed by this `setting` utility, please do not change it manually.
 
-| Option name | Key | Value kind | Meaning |
-| --- | --- | --- | --- |
-| Raid level | `ig.user.raid.level` | in range 1-13 | 1 = R1 (T4), 13 = R13 (T16) |
-| Raid mode | `ig.user.raid.mode` | in range 1-3 | 1 = Normal, 2 = Hard, 3 = Heroic |
-| World Boss level | `ig.user.world-boss.level` | in range 1-8 | 1 = Orlag Clan (T3-T12), 3 = Melvin Factory (T10-T11),... |
-| Expedition door to enter | `ig.user.expedition.place` | in range 1-4 | for example in Idol Dimension, 1 = Blublix (first door) and 4 = Astamus (final door) |
+| Option name | Key | Value kind | Meaning | Can leave empty and select at run time |
+| --- | --- | --- | --- | --- |
+| Raid level | `ig.user.raid.level` | in range 1-13 | 1 = R1 (T4), 13 = R13 (T16) | No |
+| Raid mode | `ig.user.raid.mode` | in range 1-3 | 1 = Normal, 2 = Hard, 3 = Heroic | No |
+| World Boss level | `ig.user.world-boss.level` | in range 1-8 | 1 = Orlag Clan (T3-T12), 3 = Melvin Factory (T10-T11),... | No |
+| Expedition door to enter | `ig.user.expedition.place` | in range 1-4 | for example in Idol Dimension, 1 = Blublix (first door) and 4 = Astamus (final door) | Yes |
 
 #### Sample output of this app
 ** WARNING ** This is an utility for setting purpose only
