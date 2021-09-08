@@ -16,6 +16,7 @@ Supported flags:
 - `--exit=X` means bot will exit after X secs if not completed, no matter how many loop remaining
 - `--profile=X` specific configuration profile (contains which Raid/World Boss to farm, which Raid mode Normal/Hard/Heroic to select)
 - `--shutdown` shutdown your computer after bot exit
+- `--ear` exit AFK if no more task to do (all out of turns and wait for resource generation)
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
 
 Notes:
