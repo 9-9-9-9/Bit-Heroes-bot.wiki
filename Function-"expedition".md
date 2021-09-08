@@ -3,6 +3,15 @@
 Arguments for scripting mode:
 > accept first argument as `loop count` is how many times to do Expedition before exit
 
+Supported types:
+- Idol Dimension
+
+Not yet supported types:
+- Inferno Dimension
+- Hallowed Dimension
+- Jammie Dimension
+- Battle Bards
+
 Supported flags:
 - `--exit=X` means bot will exit after X secs if not completed, no matter how many loop remaining
 - `--shutdown` shutdown your computer after bot exit
