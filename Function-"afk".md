@@ -1,5 +1,8 @@
 > Since version 1.2.4
-> Since version 1.4.0, supported all for Web and except Invasion for Steam
+>
+> Since version 1.4.0, supported all for Web and except Invasion for Steam and Expedition's Inferno, Hallowed, Jammie, Battle Bards for both Web and Steam
+>
+> Since version 1.6.0, supported all for Web and Steam **except Expedition's Inferno, Hallowed, Jammie, Battle Bards for both Web and Steam**
 
 *This function does not support select level/mode, how many badge/ticket/... to consumes and can only everything by default so please chose everything first manually then use this*
 
@@ -30,6 +33,6 @@ Test result
 | OS | AFK on Mini-client 800x520 | AFK on Steam 800x480 |
 | --- | --- | --- |
 | Ubuntu 18.04 (development environment) | Work perfectly | N/A |
-| Windows 10 x64 | Not tested | Not supported |
+| Windows 10 x64 | Not tested | Work perfectly |
 | Windows 7 x64 (on Virtual Box) | Not work | Work perfectly |
 | ~MacOS 10.14 High Sierra~ | Not work | N/A |
