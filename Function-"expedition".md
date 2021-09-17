@@ -5,7 +5,7 @@ Arguments for scripting mode:
 
 Supported types:
 - Idol Dimension
-- Hallowed Dimension
+- Hallowed Dimension (since [1.6.1](https://github.com/9-9-9-9/Bit-Heroes-bot/releases/tag/release-1.6.1))
 
 Not yet supported types:
 - Inferno Dimension
