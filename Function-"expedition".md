@@ -5,10 +5,10 @@ Arguments for scripting mode:
 
 Supported types:
 - Idol Dimension
+- Hallowed Dimension
 
 Not yet supported types:
 - Inferno Dimension
-- Hallowed Dimension
 - Jammie Dimension
 - Battle Bards
 
@@ -22,6 +22,6 @@ Test result
 | OS | Expedition on Mini-client 800x520 | Expedition on Steam 800x480 |
 | --- | --- | --- |
 | Ubuntu 18.04 (development environment) | Not tested| N/A |
-| Windows 10 x64 | Not tested | Not tested |
+| Windows 10 x64 | Not tested | Work perfectly |
 | Windows 7 x64 (on Virtual Box) | Work perfectly | Work perfectly |
 | ~MacOS 10.14 High Sierra~ | Not work | Not work |
