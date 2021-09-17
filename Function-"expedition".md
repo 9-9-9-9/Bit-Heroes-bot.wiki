@@ -14,6 +14,7 @@ Not yet supported types:
 
 Supported flags:
 - `--exit=X` means bot will exit after X secs if not completed, no matter how many loop remaining
+- `--profile=X` specific configuration profile (contains which Expedition door to farm)
 - `--shutdown` shutdown your computer after bot exit
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
 
