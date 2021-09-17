@@ -2,9 +2,18 @@
 >
 > Since version 1.4.0, supported all for Web and except Invasion for Steam and Expedition's Inferno, Hallowed, Jammie, Battle Bards for both Web and Steam
 >
-> Since version 1.6.0, supported all for Web and Steam **except Expedition's Inferno, Hallowed, Jammie, Battle Bards for both Web and Steam**
+> Since version 1.6.0, supported all for Web and Steam **except Expedition's Inferno, Hallowed, Jammie, Battle Bards**
+>
+> Since version 1.6.1, supported all for Web and Steam **except Expedition's Inferno, Jammie, Battle Bards**
 
 *This function does not support select level/mode, how many badge/ticket/... to consumes and can only everything by default so please chose everything first manually then use this*
+
+Arguments for scripting mode (since [1.6.1](https://github.com/9-9-9-9/Bit-Heroes-bot/releases/tag/release-1.6.1)):
+> accept first argument as `tasks_combination` is combination of P (PVP), B (World Boss), R (Raid), I (Invasion), E (Expedition), V (GVG), G (Gauntlet), T (Trials), 1 (PVP/World Boss/Raid), 2 (Invasion/GVG/Expedition), 3 (Trials/Gauntlet), A (All)
+
+For example: 1et stands for PVP + World Boss + Raid + Expedition + Trials
+
+Example how to call from command line: `java -jar BitHeroes.jar afk 1et [additional flags...]`
 
 Supported flags:
 - `--pvp` do PVP
@@ -15,9 +24,9 @@ Supported flags:
 - `--trials` do Trials
 - `--gauntlet` do Gauntlet
 - `--raid` do Raid, but [must select raid level & mode](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Select-Raid-World-Boss-level,-mode,..-using-%60setting%60-function)
-- `--all` do everything above
+- ~`--all` do everything above~ Removed since [1.6.1](https://github.com/9-9-9-9/Bit-Heroes-bot/releases/tag/release-1.6.1)
 - `--exit=X` means bot will exit after X secs if not completed, no matter how many loop remaining
-- `--profile=X` specific configuration profile (contains which Raid/World Boss to farm, which Raid mode Normal/Hard/Heroic to select)
+- `--profile=X` specific configuration profile (contains which Raid/World Boss/Expedition door to farm, which Raid mode Normal/Hard/Heroic to select)
 - `--shutdown` shutdown your computer after bot exit
 - `--ear` exit AFK if no more task to do (all out of turns and wait for resource generation)
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
