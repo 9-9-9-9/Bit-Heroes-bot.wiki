@@ -1,6 +1,7 @@
-Welcome to wiki of the 99bot!
+### Welcome to wiki of the 99bot!
 
 Website: [bh99bot.com](http://bh99bot.com)
+
 Command-line builder: [cb.bh99bot.com](http://bh99bot.com/command-builder.html)
 
 Sub-links:
