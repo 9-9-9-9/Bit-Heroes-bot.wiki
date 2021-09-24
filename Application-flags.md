@@ -11,7 +11,7 @@ For a full list of supported flags for each bot function, please run `help.bat` 
 | `--debug` | (for debugging purpose) Print debug messages | No print | All |
 | `--mute` | Do not push notification to Telegram channel | Muted | All |
 | `--img` | (for debugging purpose) Save images to `./out/<app_name>` directory | Not save | All |
-| `--close-game` | Close game window when bot is going to exit (wait 10 minutes) (applied to Mini-client on Linux and Steam on Windows) | No close | All |
+| `--close-game` | 1.7.3+: Close game window when bot is going to exit (wait 10 minutes) (applied to Mini-client on Linux and Steam on Windows). 1.7.2 and earlier, it close game window immediately upon bot exiting | No close | All |
 
 How to use:
 > java -jar BitHeroes.jar "function_name" "param1" ["param2"] [--flags]
