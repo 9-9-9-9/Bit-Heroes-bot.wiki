@@ -9,3 +9,5 @@ This bot supports pushing notification via Telegram, this is how to do it
 Later on, if you want to disable Telegram, you can choose one of the following ways:
 1. Remove either value of the telegram keys on user-config.properties
 2. Provide `--mute` flag when running program
+
+P/s: from `1.7.3`, there is new key added `telegram.instance-id`. In case you run bot on multiple machines (for multiple accounts purpose), you can give a value to this flag, it will be added to telegram message so you will know which machine sent this message. For example you filled value `boo` into this case: `telegram.instance-id=boo` so all Telegram messages from this `boo` machine will look like: `[AFK:`boo`] Finished`
