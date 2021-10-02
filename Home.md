@@ -1,8 +1,8 @@
 ### Welcome to wiki of the 99bot!
 
-Website: [bh99bot.com](http://bh99bot.com)
+Website: [bh99bot.com](https://bh99bot.com)
 
-Command-line builder: [cb.bh99bot.com](http://bh99bot.com/command-builder.html)
+Command-line builder: [cb.bh99bot.com](https://bh99bot.com/command-builder.html)
 
 Sub-links:
 - [Basic setup](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Basic-setup)
