@@ -28,9 +28,9 @@ Notes: it's able to generate more than one client, just by modify the '1.' prefi
     - `10.game.auth.token`
 
 Test result
-| OS | Mini-client 800x520 |
+| OS | Generate 800x520 |
 | --- | --- |
-| Ubuntu 18.04 (development environment) | Work perfectly |
+| Ubuntu 18.04 (development environment) | Works perfectly |
 | Windows 10 x64 | Work perfectly |
-| Windows 7 x64 (on Virtual Box) | Work perfectly |
-| MacOS 10.14 High Sierra | Work perfectly |
+| Windows 7 x64 (on Virtual Box) | Works perfectly |
+| MacOS 10.14 High Sierra | Works perfectly |
