@@ -1,6 +1,6 @@
 From Bit Heroes bot version 1.4.0 toward, JNA was added to support automatically detect game screen offset
 
-But if it doesn't work, you have to setting it manually by doing the following steps:
+But if you are using Web version of Bit Heroes or the automatic detection method it doesn't work, you have to setting it manually by doing the following steps:
 
 1. Play game on Steam client or web version at https://www.kongregate.com/games/Juppiomenz/bit-heroes using Google Chrome
 2. Make a screenshot and paste/open it using Paint (on Windows) or something like that on other OSes
