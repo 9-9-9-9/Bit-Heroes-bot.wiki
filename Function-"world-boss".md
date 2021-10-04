@@ -10,9 +10,9 @@ Supported flags:
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
 
 Test result
-| OS | WorldBoss on Mini-client 800x520 | WorldBoss on Steam 800x480 |
-| --- | --- | --- |
-| Ubuntu 18.04 (development environment) | Work perfectly | N/A |
-| Windows 10 x64 | Not tested | Not tested |
-| Windows 7 x64 (on Virtual Box) | Not tested | Work perfectly |
-| ~MacOS 10.14 High Sierra~ | Not work | N/A |
+| OS | WorldBoss on Mini-client 800x520 | WorldBoss on Steam 800x480 | WorldBoss on Steam 800x520 (v2.0.0+) |
+| --- | --- | --- | --- |
+| Ubuntu 18.04 (development environment) | Works perfectly | N/A | N/A |
+| Windows 10 x64 | Works perfectly | Works perfectly | Works perfectly |
+| Windows 7 x64 (on Virtual Box) | Works perfectly | Works perfectly | Works perfectly |
+| ~MacOS 10.14 High Sierra~ | Not work | N/A | N/A |
