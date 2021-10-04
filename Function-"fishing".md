@@ -1,5 +1,7 @@
 *To use this function, you have to be ready on fishing state, and the Start button is visible clearly on the screen*
 
+[Watch on YouTube: https://youtu.be/uGbISSCGpIk](https://youtu.be/uGbISSCGpIk)
+
 Supported flags:
 - `--exit=X` means bot will exit after X secs if not completed, no matter how many loop remaining
 - `--shutdown` shutdown your computer after bot exit
