@@ -19,9 +19,9 @@ Supported flags:
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
 
 Test result
-| OS | Expedition on Mini-client 800x520 | Expedition on Steam 800x480 |
-| --- | --- | --- |
-| Ubuntu 18.04 (development environment) | Not tested| N/A |
-| Windows 10 x64 | Not tested | Work perfectly |
-| Windows 7 x64 (on Virtual Box) | Work perfectly | Work perfectly |
-| ~MacOS 10.14 High Sierra~ | Not work | Not work |
+| OS | Expedition on Mini-client 800x520 | Expedition on Steam 800x480 | Expedition on Steam 800x520 (v2.0.0+) |
+| --- | --- | --- | --- |
+| Ubuntu 18.04 (development environment) | Works perfectly | N/A | N/A |
+| Windows 10 x64 | Works perfectly | Works perfectly | Works perfectly |
+| Windows 7 x64 (on Virtual Box) | Works perfectly | Works perfectly | Works perfectly |
+| ~MacOS 10.14 High Sierra~ | Not work | N/A | N/A |
