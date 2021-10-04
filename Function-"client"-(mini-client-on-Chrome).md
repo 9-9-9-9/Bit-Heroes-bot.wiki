@@ -31,6 +31,6 @@ Test result
 | OS | Generate 800x520 |
 | --- | --- |
 | Ubuntu 18.04 (development environment) | Works perfectly |
-| Windows 10 x64 | Work perfectly |
+| Windows 10 x64 | Works perfectly |
 | Windows 7 x64 (on Virtual Box) | Works perfectly |
 | MacOS 10.14 High Sierra | Works perfectly |
