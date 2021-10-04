@@ -26,4 +26,6 @@ For example:
 Sample command:
 > ./matrix.sh FFFFFF 60 /path/to/button/start_fishing.bmp
 
+**The matrix app was @Depracated, use the tp app instead**
+
 **Important: always use BMP images**
