@@ -6,6 +6,8 @@ Command-line builder: [cb.bh99bot.com](https://bh99bot.com/command-builder.html)
 
 How to download and use: [download.bh99bot.com](https://bh99bot.com/download.html)
 
+YouTube channel: [youtube.bh99bot.com (short url)](http://youtube.bh99bot.com)
+
 Sub-links:
 - [Basic setup](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Basic-setup)
 - [Function `rerun`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22rerun%22)
