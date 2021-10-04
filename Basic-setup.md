@@ -5,9 +5,9 @@
 3. [Install Google Chrome](https://www.google.com/chrome)
 4. That's all, now you can launch bot:
 - `steam.bot.bat` for Steam client on Windows
-- `web.bot.bat` for Mini-client on Windows
+- `web.bot.bat` for [Mini-client](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22client%22-(mini-client-on-Chrome)) on Windows
 - `web.bot.bat` for playing on Web on Windows ([Require specify game window's screen coordinate! Read more here](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Manually-setting-game-screen-coordinate))
-- `./bot.sh` for Mini-client on Linux/MacOS
+- `./bot.sh` for [Mini-client](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22client%22-(mini-client-on-Chrome)) on Linux/MacOS
 - `./bot.sh` for playing on Web on Linux/MacOS ([Require specify game window's screen coordinate! Read more here](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Manually-setting-game-screen-coordinate))
 -  or from command line: `java -jar BitHeroes.jar`
 
