@@ -1,5 +1,12 @@
 ### Welcome to wiki of the 99bot!
 
+> We play the game, don't let the game play us 🤔
+
+> Here is the deal: You spend your time for your family ✌️ and 99bot helps you persuade the Familiars 👍
+
+> Eat duck, eat all the bones 🦴 Don't waste any minute of your Bitgor also your sleeping time 🤗
+
+
 Website: [bh99bot.com](https://bh99bot.com)
 
 Command-line builder: [cb.bh99bot.com](https://bh99bot.com/command-builder.html)
