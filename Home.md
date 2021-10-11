@@ -35,5 +35,6 @@ Sub-links:
 - [Notes for Windows users](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Notes-for-Windows-users)
 - [How can this bot works cross platform?](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/How-can-this-bot-works-cross-platform%3F)
 - [Manually setting game screen coordinate](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Manually-setting-game-screen-coordinate)
+- [Auto update](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Auto-update-bot)
 
 ![Logo](https://bh99bot.com/img/bh99bot.png)
