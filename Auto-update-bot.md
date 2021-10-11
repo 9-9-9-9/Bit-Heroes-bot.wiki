@@ -1,4 +1,4 @@
-From version 2.2.0+ bot able to update itself
+From version [2.2.0](https://github.com/9-9-9-9/Bit-Heroes-bot/releases/tag/release-2.2.0)+ bot able to update itself
 
 When you see the message:
 > ** UPDATE NOTICE ** Please run file update-99bot.bat (or .sh) to update 99bot to the latest released version X.Y.Z
