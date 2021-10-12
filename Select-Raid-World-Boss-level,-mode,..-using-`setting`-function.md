@@ -3,7 +3,7 @@
 - Windows: run `setting.bat`
 - Other OS: run `setting.sh`
 
-you will go through an instruction to select which boss to fight on World Boss, which Raid and Raid mode to farm.
+you will go through an instruction to select which boss to fight on World Boss, which Raid and Raid mode to farm, which Expedition door to enter, which target to select in PVP.
 
 After completed configuration, settings will be saved into a file named `readonly.<profile_name>.user-config.properties`. That file will be managed by this `setting` utility, please do not change it manually.
 
@@ -13,6 +13,9 @@ After completed configuration, settings will be saved into a file named `readonl
 | Raid mode | `ig.user.raid.mode` | in range 1-3 | 1 = Normal, 2 = Hard, 3 = Heroic | No |
 | World Boss level | `ig.user.world-boss.level` | in range 1-8 | 1 = Orlag Clan (T3-T12), 3 = Melvin Factory (T10-T11),... | No |
 | Expedition door to enter | `ig.user.expedition.place` | in range 1-4 | for example in Idol Dimension, 1 = Blublix (first door) and 4 = Astamus (final door) | Yes |
+| (2.3.0+) Target to select in PVP | `ig.user.pvp.target` | in range 1-4 | 1 = first line, 4 = 4th line | Yes (default to select first line as usual) |
+
+From [2.3.0+](https://github.com/9-9-9-9/Bit-Heroes-bot/releases/tag/release-2.3.0), you can select target to fight in PVP (1st/2nd/3rd/4th line). To do this, run `setting.bat` (or setting.sh), if not specified, default select first line as usual. To prevent wrong targeting and un-expected loss on other target-selectable ranking like GVG...(which having the same target-selection method) while doing AFK, **this feature works and only works** when bot itself attends to PVP by selecting the PVP icon (top left of game screen). That means if you select the PVP icon yourself or enter PVP before bot click etc.., it only select the first line as target as default
 
 #### Sample output of this app
 ** WARNING ** This is an utility for setting purpose only
