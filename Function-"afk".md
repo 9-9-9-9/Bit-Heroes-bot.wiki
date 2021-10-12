@@ -5,6 +5,8 @@
 > Since version 1.6.0, supported all for Web and Steam **except Expedition's Inferno, Hallowed, Jammie, Battle Bards**
 >
 > Since version 1.6.1, supported all for Web and Steam **except Expedition's Inferno, Jammie, Battle Bards**
+>
+> From [2.3.0+](https://github.com/9-9-9-9/Bit-Heroes-bot/releases/tag/release-2.3.0), you can select target to fight in PVP (1st/2nd/3rd/4th line). To do this, run `setting.bat` (or setting.sh), if not specified, default select first line as usual. To prevent wrong targeting and un-expected loss on other target-selectable ranking like GVG... while doing AFK, this feature works and only works when bot itself attends to PVP by selecting the PVP icon (top left of game screen). That means if you select the PVP icon yourself or enter PVP before bot click etc.., it only select the first line as target as default
 
 *This function does not support select level/mode, how many badge/ticket/... to consumes and can only everything by default so please chose everything first manually then use this*
 
