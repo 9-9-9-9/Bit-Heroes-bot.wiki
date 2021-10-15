@@ -1,4 +1,6 @@
-### Welcome to wiki of the 99bot!
+# Bit Heroes bot
+
+### This is Wiki of the 99bot!
 
 > We play the game, don't let the game play us 🤔
 
