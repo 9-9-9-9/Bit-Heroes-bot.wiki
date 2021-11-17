@@ -1,21 +1,12 @@
 # Bit Heroes bot
 
-### This is Wiki of the 99bot!
+### This is Wiki of the bot!
 
 > We play the game, don't let the game play us 🤔
 
-> Here is the deal: You spend your time for your family ✌️ and 99bot helps you persuade the Familiars 👍
+> Here is the deal: You spend your time for your family ✌️ and bot helps you persuade the Familiars 👍
 
 > Eat duck, eat all the bones 🦴 Don't waste any minute of your Bitgor also your sleeping time 🤗
-
-
-Website: [bh99bot.com](https://bh99bot.com)
-
-Command-line builder: [cb.bh99bot.com](https://bh99bot.com/command-builder.html)
-
-How to download and use: [download.bh99bot.com](https://bh99bot.com/download.html)
-
-YouTube channel: [youtube.bh99bot.com (short url)](http://youtube.bh99bot.com)
 
 Sub-links:
 - [Basic setup](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Basic-setup)
@@ -38,5 +29,3 @@ Sub-links:
 - [How can this bot works cross platform?](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/How-can-this-bot-works-cross-platform%3F)
 - [Manually setting game screen coordinate](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Manually-setting-game-screen-coordinate)
 - [Auto update](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Auto-update-bot)
-
-![Logo](https://bh99bot.com/img/bh99bot.png)
