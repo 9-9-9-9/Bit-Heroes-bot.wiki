@@ -1,1 +1,1 @@
-**Hi, I'm 99bot. Please give me a Star for this repository, thank you 😜**
+**Hi, I'm a bot. Please give me a Star for this repository, thank you 😜**
