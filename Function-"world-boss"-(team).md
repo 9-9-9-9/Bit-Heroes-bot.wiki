@@ -1,5 +1,7 @@
 > Since [2.8.1](https://github.com/9-9-9-9/Bit-Heroes-bot/releases/tag/release-2.8.1)
 
+> Since ~2.8.0~ (suspend in 2.8.0 due to bad configuration flow)
+
 *This function is **Team** only and does not support select level or type of World Boss. Must enter the ready interface before start this bot*
 
 Arguments for scripting mode:
@@ -8,6 +10,11 @@ Arguments for scripting mode:
 > accept second argument as `minimum number of team members` is "Minimum number of team members required to Start hunting boss (otherwise bot will wait)". Eg: If you want to wait until your team has at least 3 members before start hunting world boss, fill it 3 here, etc...
 
 > accept third argument as `Number of team members the World Boss supports` is "How many team members does the World Boss supports" (must fill it correctly and exactly). Eg: 3 (Netherworld, 3XT3RM1N4T10N, Brimstone Syndicate, Titans Attack, The Ignited Abyss), 4 (Melvin Factory, Nordic Dream), 5 (Orlag Clan)
+
+Example for scripting mode:
+> steam.bot.bat world-boss-team 1000 3 5 --alter-interval=500ms
+
+Which means: start World Boss Team to hunt boss 1000 times, minimum number of team members required to start is 3 and the World Boss itself supports 5 team members. Set the scan&detect rate to 500ms (half a seconds) for faster processing (recommended flag for PC with not bad hardware)
 
 Suggest for strong hardware PC:
 - Use flag `--alter-interval=200ms` to increase scan & detect speed (default 1800ms is 1.8 seconds)
