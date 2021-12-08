@@ -24,6 +24,8 @@ Supported flags:
 - `--shutdown` shutdown your computer after bot exit
 - [Global flags](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
 
+Beware: the timeout is 15 minutes, it means if it take more than 15m per any loop, bot will stop (loop decreasement upon bot clicking the ReGroup button)
+
 Test result
 | OS | WorldBoss on Mini-client 800x520 | WorldBoss on Steam 800x520 (v2.0.0+) |
 | --- | --- | --- |
