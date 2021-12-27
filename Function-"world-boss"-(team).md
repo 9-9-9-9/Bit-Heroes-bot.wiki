@@ -17,7 +17,7 @@ Example for scripting mode:
 Which means: start World Boss Team to hunt boss 1000 times, minimum number of team members required to start is 3 and the World Boss itself supports 5 team members. Set the scan&detect rate to 500ms (half a seconds) for faster processing (recommended flag for PC with not bad hardware)
 
 Suggest for strong hardware PC:
-- Use flag `--alter-interval=200ms` to increase scan & detect speed (default 1800ms is 1.8 seconds)
+- Use flag `--alter-interval=200ms` to increase scan & detect speed (default is 1800ms equals to 1.8 seconds)
 
 Supported flags:
 - `--exit=X` means bot will exit after X secs if not completed, no matter how many loop remaining
