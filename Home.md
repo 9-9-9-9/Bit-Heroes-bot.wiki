@@ -6,8 +6,6 @@
 
 > Here is the deal: You spend your time for your family ✌️ and bot helps you persuade the Familiars 👍
 
-> Eat duck, eat all the bones 🦴 Don't waste any minute of your Bitgor also your sleeping time 🤗
-
 Sub-links:
 - [Basic setup](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Basic-setup)
 - [Function `rerun`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22rerun%22)
