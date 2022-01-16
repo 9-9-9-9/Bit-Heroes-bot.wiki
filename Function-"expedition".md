@@ -3,14 +3,7 @@
 Arguments for scripting mode:
 > accept first argument as `loop count` is how many times to do Expedition before exit
 
-Supported types:
-- Idol Dimension
-- Hallowed Dimension (since [1.6.1](https://github.com/9-9-9-9/Bit-Heroes-bot/releases/tag/release-1.6.1))
-- Inferno Dimension (since [2.4.0](https://github.com/9-9-9-9/Bit-Heroes-bot/releases/tag/release-2.4.0))
-
-Not yet supported types:
-- Jammie Dimension
-- Battle Bards
+Supported all dimentions
 
 Supported flags:
 - `--exit=X` means bot will exit after X secs if not completed, no matter how many loop remaining
