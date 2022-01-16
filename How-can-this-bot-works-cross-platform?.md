@@ -1,3 +1,5 @@
+> FYI: this `bw matrix` format is already out of dated. I changed to use another new format `tolerant pixel` to handle image detection for better result but I'm lazy to write another wiki
+
 This bot use one code but works across platforms like Windows, Linux ([and maybe MacOS](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Notes-for-MacOS-users)), here is why:
 ___
 Original issue:
