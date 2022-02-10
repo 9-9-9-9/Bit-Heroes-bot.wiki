@@ -28,3 +28,4 @@ Sub-links:
 - [How can this bot works cross platform?](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/How-can-this-bot-works-cross-platform%3F)
 - [Manually setting game screen coordinate](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Manually-setting-game-screen-coordinate)
 - [Auto update](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Auto-update-bot)
+- [Script example](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Script-example)
