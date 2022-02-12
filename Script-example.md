@@ -40,3 +40,5 @@ Let's say how to create a script that can launch bot, do fishing 500 times
 With Web/Mini-client version, replace `steam.bot.bat` with `web.bot.bat`
 
 On Linux, replace `call steam.bot.bat` with `./bot.sh`
+
+Explore more flags [here](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Application-flags)
