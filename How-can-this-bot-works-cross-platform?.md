@@ -12,7 +12,7 @@ Resolve:
   - The provided RGB colors must be match within specific tolerant defined in `tolerant.color.bw` key
   - Other pixels with RGB != 0xFFFFFF and provided RGB will match any pixels with RGB different with provided RGB
 - Basically, the images contain only black and similar to black colors which has minimum change when faced with the `Gamma Correction` issue and will match cross platforms
-- Use hard-coded coordinate to detect image on a small screen rectangle with good performance and click <= this is why you have to configure `screen.offset.x` and `screen.offset.y` on user-config.properties file [as described where](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Basic-setup)
+- Use hard-coded coordinate to detect image on a small screen rectangle with good performance and click <= this is why you have to configure `screen.offset.x` and `screen.offset.y` on user-config.properties file [as described here](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Basic-setup)
 
 For example:
 - Color to keep: 0xFFFFFF (white)
