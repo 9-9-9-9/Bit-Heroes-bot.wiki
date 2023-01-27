@@ -1,6 +1,8 @@
 Arguments for scripting mode:
 > accept first argument as `character slot` (1 or 2 or 3)
 
+> eg: change-character 3
+
 Supported flags:
 - `--exit=X` means bot will exit after X secs if not completed, no matter how many loop remaining
 - `--shutdown` shutdown your computer after bot exit
@@ -11,4 +13,4 @@ Notes:
 
 Author: [@daredoes](https://github.com/daredoes)
 
-Since [v3.5.0 at #91](https://github.com/9-9-9-9/Bit-Heroes-bot/pull/91)
+Since [v3.5.1 at #91](https://github.com/9-9-9-9/Bit-Heroes-bot/pull/91)
