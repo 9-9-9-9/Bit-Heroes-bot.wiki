@@ -15,6 +15,7 @@ Sub-links:
 - [Function `world-boss` (solo)](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22world-boss%22)
 - [Function `world-boss` (team)](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22world-boss%22-(team))
 - [Function `raid`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22raid%22)
+- [Function `quest`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22quest%22)
 - [Function `pvp`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22pvp%22)
 - Function [`invasion`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22invasion%22) / [`gvg`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22gvg%22) / [`expedition`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22expedition%22)
 - Function [`trials`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22trials%22) / [`gauntlet`](https://github.com/9-9-9-9/Bit-Heroes-bot/wiki/Function-%22gauntlet%22)
